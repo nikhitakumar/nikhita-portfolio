@@ -3,43 +3,41 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Nikhita Kumar — UX Designer based in San Francisco." />
+  <meta name="description" content="Nikhita Kumar is a UX designer who makes complex enterprise systems clearer, more scalable, and more human." />
   <title>Nikhita Kumar — UX Designer</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css" /><link rel="icon" href="favicon.svg" type="image/svg+xml" /><link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin /><meta property="og:type" content="website" /><meta property="og:site_name" content="Nikhita Kumar" /><meta property="og:title" content="Nikhita Kumar — UX Designer" /><meta property="og:description" content="Nikhita Kumar is a UX designer who makes complex enterprise systems clearer, more scalable, and more human." /><meta property="og:image" content="https://nikhitakumar.com/assets/og-image.png" /><meta name="twitter:card" content="summary_large_image" /><meta name="theme-color" content="#f7f6f2" />
 </head>
-<body>
+<body id="top" class="home-page">
   <header class="site-header">
     <a class="wordmark" href="index.html">Nikhita Kumar</a>
     <nav aria-label="Primary navigation">
-      <a class="active" href="index.html">Home</a>
       <a href="work.html">Work</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="social" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
   </header>
 
   <main>
     <section class="hero section">
+      <div class="hero-starfield" aria-hidden="true">
+        <span class="hero-star hero-star-one">✦</span>
+        <span class="hero-star hero-star-two">✧</span>
+        <span class="hero-star hero-star-three">✽</span>
+      </div>
       <div class="hero-copy">
-        <p class="eyebrow">UX DESIGNER · SAN FRANCISCO</p>
-        <h1>Designing clear, useful experiences for complex systems.</h1>
-        <p class="lede">I’m Nikhita, a UX designer with 10+ years of experience blending user empathy with technical insight to design intuitive, scalable digital products.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="work.html">View my work</a>
-          <a class="text-link" href="about.html">More about me →</a>
-        </div>
+        <h1><span class="hero-greeting">Hi<b class="hero-comma">,</b> I’m Nikhita<b class="hero-comma">,</b></span><span class="hero-title">a UX Designer.</span></h1>
       </div>
-      <div class="hero-art" aria-label="Portrait of Nikhita Kumar">
-        <img src="assets/profile.svg" alt="Portrait of Nikhita Kumar" />
+      <div class="hero-art">
+        <img src="assets/profile-cutout.png" alt="Portrait of Nikhita Kumar" />
       </div>
+      <a class="hero-scroll" href="#what-i-do">Scroll down &amp; explore <span aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="intro section section-border">
+    <section class="intro section section-border" id="what-i-do">
       <p class="section-kicker">WHAT I DO</p>
       <div class="intro-grid">
-        <h2>I simplify workflows, uncover real user needs, and turn messy problems into thoughtful product experiences.</h2>
-        <p>I bring a front-end engineering background to UX, which helps me collaborate deeply with developers and design for real-world constraints. I’m especially interested in internal tools, complex workflows, and products that make people’s work easier.</p>
+        <h2>I create intuitive experiences for complex systems.</h2>
+        <div class="intro-copy"><p>I make technical workflows clearer, more useful, and ready to scale—bringing together user insight, design systems, and front-end fluency.</p><p>My work spans employee experience, B2B platforms, and enterprise infrastructure.</p><p>With a foundation in UI development, I specialize in simplifying workflows, collaborating closely with users, and turning real-world challenges into elegant design solutions.</p></div>
       </div>
     </section>
 
@@ -47,40 +45,49 @@
       <div class="section-heading">
         <div>
           <p class="section-kicker">SELECTED WORK</p>
-          <h2>Recent projects</h2>
+          <h2>Selected projects</h2>
         </div>
         <a class="text-link" href="work.html">See all work →</a>
       </div>
 
       <div class="project-grid">
-        <a class="project-card project-card-featured" href="work.html#cisco">
-          <div class="project-meta"><span>ENTERPRISE UX</span><span>2025–PRESENT</span></div>
+        <a class="project-card" href="cisco.html">
+          <div class="project-meta"><span><strong class="work-company">CISCO</strong></span><span>2025–PRESENT</span></div>
           <h3>Employee experience platforms</h3>
           <p>Designing role-based experiences that bring scattered internal resources into simpler, more useful workflows.</p>
+          <span class="card-preview"><img src="assets/covers/cisco.png" alt="Cisco Hiring Support Hub interface" loading="lazy" /></span>
           <span class="card-arrow">↗</span>
         </a>
 
-        <a class="project-card" href="work.html#cognub">
-          <div class="project-meta"><span>B2B PRODUCT</span><span>UX / UI</span></div>
-          <h3>Cognub USA</h3>
+        <a class="project-card" href="innovation-incubator.html">
+          <div class="project-meta"><span><strong class="work-company">INNOVATION INCUBATOR</strong></span><span>2021–2025</span></div>
+          <h3>Inventory management system</h3>
           <p>Designing an inventory and order management experience for a team moving beyond Excel-based workflows.</p>
+          <span class="card-preview"><img src="assets/covers/inventory.png" alt="Inventory management interface" loading="lazy" /></span>
           <span class="card-arrow">↗</span>
         </a>
 
-        <a class="project-card" href="work.html#ai-assistant">
-          <div class="project-meta"><span>AI PRODUCT</span><span>CONCEPT</span></div>
-          <h3>AI task management assistant</h3>
-          <p>Exploring how AI can surface project risk, automate status collection, and help teams stay ahead of delays.</p>
+        <a class="project-card" href="datera.html">
+          <div class="project-meta"><span><strong class="work-company">DATERA</strong></span><span>2017–2021</span></div>
+          <h3>Software-defined storage platform</h3>
+          <p>Guided setup, provisioning, resiliency and cloud-backup workflows for a data center storage platform.</p>
+          <span class="card-preview"><img src="assets/covers/datera.png" alt="Datera storage performance dashboard" /></span>
           <span class="card-arrow">↗</span>
-        </a>
+        </a>      </div>
 
-        <a class="project-card" href="work.html#datera">
-          <div class="project-meta"><span>ENTERPRISE</span><span>2017–2021</span></div>
-          <h3>Datera</h3>
-          <p>Product design work across complex infrastructure and enterprise software experiences.</p>
-          <span class="card-arrow">↗</span>
-        </a>
+    </section>
+
+    <section class="ai-practice section section-border">
+      <div class="ai-practice-copy">
+        <p class="section-kicker">AI-AUGMENTED PRACTICE</p>
+        <h2>Use AI to accelerate exploration&nbsp;– not replace design judgment.</h2>
+        <p>I use Microsoft Copilot and Figma AI Agent to accelerate prototyping, create reusable skills, and populate data-intensive designs from stakeholder-provided content. User context, accessibility, and accountable decision-making remain central.</p>
       </div>
+      <ol class="ai-workflow" aria-label="Human-centered AI workflow">
+        <li><span>01</span><strong>Start with context</strong><p>Ground the work in user needs, constraints, and real content.</p></li>
+        <li><span>02</span><strong>Explore faster</strong><p>Use AI to test directions and reduce repetitive production work.</p></li>
+        <li><span>03</span><strong>Design with accountability</strong><p>Apply human judgment, accessibility, and systems thinking before shipping.</p></li>
+      </ol>
     </section>
 
     <section class="cta section section-border">
@@ -91,8 +98,12 @@
   </main>
 
   <footer class="site-footer">
-    <span>© 2026 Nikhita Kumar</span>
+    <span>© 2026 Nikhita Kumar</span><span class="footer-links"><a href="mailto:nikhita.kmr@gmail.com">Email</a><a href="https://www.linkedin.com/in/nikhitakumar/" target="_blank" rel="noreferrer">LinkedIn ↗</a></span>
     <a href="#top">Back to top ↑</a>
   </footer>
+  <script src="project-gallery.js"></script>
+  <script src="back-to-top.js"></script>
+  <script src="motion.js"></script>
+  <script src="page-transitions.js"></script>
 </body>
 </html>

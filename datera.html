@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="Datera case study by Nikhita Kumar: making a software-defined storage platform easy to monitor and configure for infrastructure administrators." /><title>Datera — Nikhita Kumar</title><link rel="stylesheet" href="styles.css" /><link rel="icon" href="favicon.svg" type="image/svg+xml" /><link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin /><meta property="og:type" content="website" /><meta property="og:site_name" content="Nikhita Kumar" /><meta property="og:title" content="Datera — Nikhita Kumar" /><meta property="og:description" content="Making a software-defined storage platform easy to monitor and configure for infrastructure administrators." /><meta property="og:image" content="https://nikhitakumar.com/assets/og-image.png" /><meta name="twitter:card" content="summary_large_image" /><meta name="theme-color" content="#f7f6f2" /></head>
+<body id="top">
+  <header class="site-header"><a class="wordmark" href="index.html">Nikhita Kumar</a><nav aria-label="Primary navigation"><a class="active" href="work.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main>
+    <section class="case-hero section"><p class="eyebrow">DATERA · INFRASTRUCTURE SOFTWARE · 2017–2021</p><h1>Software-defined storage platform</h1><p class="case-summary">Redesigned and built dashboards and workflows for a scale-out storage platform, making complex infrastructure easier to monitor and manage.</p></section>
+    <section class="case-at-a-glance section section-border" aria-label="Project at a glance"><p class="section-kicker">PROJECT AT A GLANCE</p><dl class="case-at-a-glance-grid"><div><dt>Context</dt><dd>Enterprise software-defined storage for large enterprises and cloud service providers</dd></div><div><dt>Problem</dt><dd>Operators couldn't read cluster health quickly, and everyday configuration was scattered across pop-ups.</dd></div><div><dt>Role</dt><dd>UX Designer &amp; Front-end Developer</dd></div><div><dt>Collaborators</dt><dd>Product managers, platform engineers and sales engineers</dd></div><div><dt>Timeline</dt><dd>July 2017–March 2021</dd></div><div><dt>Constraints</dt><dd>Deeply technical domain, interdependent objects, live data, and new platform capabilities every release</dd></div><div><dt>Tools</dt><dd>Sketch, React, HTML, CSS, JavaScript</dd></div><div><dt>Outcome</dt><dd>A dashboard operators could scan in seconds, a settings experience about 25% faster in walkthroughs, and one pattern library for every new feature</dd></div></dl></section>
+
+    <article class="case-content section">
+      <p class="case-note"><strong>A note on this project.</strong> This work is from 2017–2021, so the visuals may look a bit dated, but the problems (dense live data, risky configuration, physical topology) are the same ones infrastructure products face today.</p>
+      <h2>Overview</h2>
+      <p>Datera turned standard servers into one scale-out, policy-driven storage platform. Instead of configuring storage by hand, administrators described what an application needed (capacity, performance, resiliency and data protection) and the system placed and managed the data to match.</p>
+      <p>As Datera’s UX designer and front-end developer for nearly four years, I worked across the cluster’s whole lifecycle: setting it up, planning for failure, provisioning applications, protecting data and monitoring performance. I designed the experiences and built them in React, so what shipped matched what we designed. This case study focuses on the two areas operators used most: <strong>monitoring the cluster</strong> and <strong>configuring the system</strong>.</p>
+      <h2>The challenge</h2>
+      <p>As the platform grew, its interface struggled to keep up.</p>
+      <ul><li><strong>Monitoring was shallow.</strong> The early dashboard showed one capacity total and a few flat lines. Operators couldn’t see which media tier was filling up, how efficiently data was stored, or whether reads or writes were driving latency.</li><li><strong>Configuration was scattered.</strong> System settings were a long, flat page of cards. Each change opened its own pop-up, so administrators lost context and struggled to find where a setting lived.</li><li><strong>Every release added concepts.</strong> Failure domains, stretch clusters and cloud backups each needed a home that felt consistent with everything else.</li></ul>
+      <p class="case-quote">How might we make a growing storage platform easier to monitor and manage, so administrators can spot problems quickly and make changes with confidence?</p>
+      <h2>My role</h2>
+      <p>I owned the experience end to end, from learning the domain to shipping production code.</p>
+    </article>
+    <section class="role-highlights" aria-label="My role responsibilities">
+      <ul class="role-highlights-list">
+        <li><strong>Domain mapping</strong><span>Modeled the storage system’s objects and relationships with engineers before designing screens.</span></li>
+        <li><strong>Research</strong><span>Gathered customer feedback through sales engineers and reviewed workflows to find where administrators slowed down or got stuck.</span></li>
+        <li><strong>Interaction &amp; visual design</strong><span>Designed flows and high-fidelity UI in Sketch for monitoring, settings, resiliency, provisioning and backup.</span></li>
+        <li><strong>Front-end development</strong><span>Built the UI in React, HTML, CSS and JavaScript, testing designs against real data as I went.</span></li>
+        <li><strong>Feedback &amp; iteration</strong><span>Received user feedback through sales engineers and iterated on the designs.</span></li>
+      </ul>
+    </section>
+
+    <article class="case-content section">
+      <h2>Design process</h2>
+      <p>Storage administrators can’t afford a wrong guess. A misplaced setting or a misread chart can mean downtime or lost data. So I treated understanding the system as the first design task, and kept design and code close together so every decision was tested against real behavior.</p>
+    </article>
+    <section class="approach-principles" aria-label="Design process">
+      <ol class="approach-principles-grid">
+        <li><span class="approach-number">01</span><strong>Learn the domain</strong><span>Sat with engineers to understand clusters, nodes, media tiers, placement policies and replicas.</span></li>
+        <li><span class="approach-number">02</span><strong>Map the system</strong><span>Drew the object model and how each object related to the others, so every screen had an obvious place.</span></li>
+        <li><span class="approach-number">03</span><strong>Find the friction</strong><span>I couldn’t reach customers directly, so I learned from sales engineers, who installed and demoed the product and heard customer problems first-hand.</span></li>
+        <li><span class="approach-number">04</span><strong>Prioritize</strong><span>Worked with product managers to rank problems by how often they happened and how risky they were.</span></li>
+        <li><span class="approach-number">05</span><strong>Design in code</strong><span>Moved from Sketch to React early, so layouts were tested with live data and real limits.</span></li>
+        <li><span class="approach-number">06</span><strong>Validate &amp; reuse</strong><span>Reviewed designs with sales engineers and product managers, then turned what worked into shared patterns.</span></li>
+      </ol>
+    </section>
+
+    <article class="case-content section">
+      <h2>Mapping the cluster lifecycle</h2>
+      <p>Mapping workflows end to end showed that the features weren’t separate. They were stages of one job, and the dashboard was where operators returned between every stage. That made it the anchor for the whole product.</p>
+    </article>
+    <section class="journey-map journey-map-5" aria-label="Cluster lifecycle">
+      <ol>
+        <li><span class="journey-step">01</span><strong>Configure</strong><span>Networking, access, users and tenants</span><em>System settings</em></li>
+        <li><span class="journey-step">02</span><strong>Plan for failure</strong><span>Group nodes into failure domains and sites</span><em>Cluster topology</em></li>
+        <li><span class="journey-step">03</span><strong>Provision</strong><span>Describe what an app needs once, reuse it</span><em>Application templates</em></li>
+        <li><span class="journey-step">04</span><strong>Protect</strong><span>Local snapshots and cloud backups</span><em>Remote snapshots</em></li>
+        <li><span class="journey-step">05</span><strong>Monitor &amp; troubleshoot</strong><span>Capacity, efficiency, performance and health</span><em>Dashboard</em></li>
+      </ol>
+    </section>
+
+    <article class="case-content section">
+      <h2 data-toc="children">The solution</h2>
+      <h3>Monitoring dashboard</h3>
+      <p>The dashboard had to answer three questions in the first few seconds: <em>Do I have enough capacity? How is the cluster performing? Is anything wrong?</em> The 2016 version, from before I joined, answered them only partly: one capacity total, headline numbers without context, and trend lines with no breakdown.</p>
+    </article>
+    <section class="case-shots" aria-label="Dashboard before">
+      <figure class="case-shot is-before"><span class="case-shot-tag">BEFORE</span><img src="assets/projects/datera/ui-dashboard-2016.jpg" width="1132" height="720" alt="2016 Datera dashboard with a single capacity donut, performance totals and flat trend lines" loading="lazy" /><figcaption>The 2016 dashboard.</figcaption></figure>
+    </section>
+    <article class="case-content section">
+      <p>I contributed to the redesign. Working with engineers on what the platform could report, we kept the same three-question layout but made each answer more specific, and turned the flat trend lines into real charts. Each numbered pin below marks a decision.</p>
+    </article>
+    <section class="case-annotated" aria-label="Redesigned dashboard, with annotated design decisions">
+      <figure class="annotated-shot"><span class="case-shot-tag is-after">AFTER</span>
+        <div class="annotated-frame">
+          <img src="assets/projects/datera/ui-dashboard.png" width="1932" height="982" alt="Redesigned Datera dashboard showing capacity by media tier, efficiency ratios, initiator and health counts, read and write performance, and live trend charts with time ranges and hover values" loading="lazy" />
+          <span class="pin" style="left:36.1%;top:9.1%">1</span>
+          <span class="pin" style="left:28.9%;top:29.8%">2</span>
+          <span class="pin" style="left:36.1%;top:45.0%">3</span>
+          <span class="pin" style="left:33.0%;top:67.7%">4</span>
+          <span class="pin" style="left:77.0%;top:18.0%">5</span>
+          <span class="pin" style="left:62.6%;top:33.3%">6</span>
+          <span class="pin" style="left:74%;top:39.9%">7</span>
+          <span class="pin" style="left:97.7%;top:9.8%">8</span>
+        </div>
+        <figcaption>The redesigned dashboard, recreated from the shipped product so the details are legible.</figcaption>
+      </figure>
+      <ol class="annotation-list">
+        <li><strong>Capacity by media tier.</strong> Placement policies put data on hybrid, all-flash or other media, so one total hid the real risk. Splitting capacity by tier shows which pool fills up first, and the usage tabs switch the donut to a single tier.</li>
+        <li><strong>Used vs. available at a glance.</strong> A donut and two large numbers show how much space is in use and how much is left, with provisioned capacity underneath for planning.</li>
+        <li><strong>Active vs. inactive, not just totals.</strong> Initiators show how many hosts are connected right now, the first thing to check when an application can’t reach its storage.</li>
+        <li><strong>Health as color-coded counts.</strong> Critical, Warning and OK counts for instances and storage nodes give a status read in one glance, instead of a list to scan.</li>
+        <li><strong>Every metric split by read and write.</strong> IOPS, throughput and latency show reads and writes separately, because a performance problem usually comes from one side.</li>
+        <li><strong>Live, then look back.</strong> Live view by default, with 1H to 1D ranges one click away, so operators can move from “what’s happening now” to “when did this start.”</li>
+        <li><strong>Read and write on one chart.</strong> Two colors, a legend, labeled axes and a shared hover readout let operators compare exact values at the moment of a spike.</li>
+        <li><strong>The next step, one click away.</strong> The three most common tasks (register initiators, provision storage, provision from a template) sit on the dashboard, because that’s where operators start.</li>
+      </ol>
+    </section>
+    <article class="case-content section">
+      <p><strong>Designing for density.</strong> The constraint was showing a lot of live data without overwhelming people. I used a strict hierarchy: one large number per question, supporting detail in lighter, smaller type underneath, and trends one level down. Gray shows totals and inactive states, blue marks the values that matter now, and read and write keep the same two colors everywhere.</p>
+      <p><strong>From overview to detail.</strong> The same pattern carried into detail pages, so operators moved from “something’s wrong” to “here’s why” without relearning the layout. An application instance page brings together access, target nodes, network and volumes. A user activity log lists every API call with its client, user and session, which helped engineers and support teams trace what changed.</p>
+    </article>
+    <section class="case-shots" aria-label="Detail and activity views">
+      <figure class="case-shot"><img src="assets/projects/datera/ui-app-instance.png" width="1897" height="928" alt="Application instance page showing access control, active initiators, target storage node and access network" loading="lazy" /><figcaption>Application instance detail.</figcaption></figure>
+      <figure class="case-shot"><img src="assets/projects/datera/ui-activity.png" width="1897" height="938" alt="User activity log listing API operations with timestamp, client type, user and session" loading="lazy" /><figcaption>User activity log, filterable by severity and tenant.</figcaption></figure>
+    </section>
+
+    <article class="case-content section">
+      <p><strong>Impact:</strong> operators could answer the three core questions (capacity, performance and health) on one screen, and move to the detail behind a problem in a click.</p>
+      <h3>System settings</h3>
+      <p>Settings were where administrators made the riskiest changes, such as networking, access and stretch clusters, and where they lost the most time. Sales engineers, who set up clusters for customers, kept running into the same problem: opening and closing several pop-ups for one task, and pausing to work out where a setting belonged.</p>
+    </article>
+    <section class="case-shots" aria-label="System settings before">
+      <figure class="case-shot is-before"><span class="case-shot-tag">BEFORE</span><img src="assets/projects/datera/ui-settings-before.png" width="1920" height="577" alt="Earlier system settings page: a flat list of gray cards with small edit icons that each opened a pop-up" loading="lazy" /><figcaption>The old settings page: every card had a small edit icon that opened its own pop-up, with no grouping.</figcaption></figure>
+    </section>
+    <article class="case-content section">
+      <p>Three findings shaped the redesign:</p>
+      <ul><li><strong>No mental model.</strong> Cards appeared in no clear order, so finding “DNS” or “Stretch cluster” meant scanning the whole page.</li><li><strong>Context lost in pop-ups.</strong> A pop-up hid the current values, so administrators couldn’t compare before and after while editing.</li><li><strong>Weak cues.</strong> Small, gray edit icons and menus made it unclear what could be changed.</li></ul>
+    </article>
+    <section class="before-after" aria-label="Settings design decisions">
+      <div class="before-after-card"><p class="section-kicker">DECISION</p><strong>Group settings by what admins are trying to do</strong><ul><li>A category list on the left: System information, Networking, Data efficiency, User management, LDAP, Tenants, Stretch cluster and Software</li><li>One category on screen at a time</li><li><em>Why:</em> administrators come with a goal (“fix DNS”), not a card name</li></ul></div>
+      <div class="before-after-card is-after"><p class="section-kicker">DECISION</p><strong>Edit in place instead of in pop-ups</strong><ul><li>Read view first; Edit switches the same page into edit mode</li><li>Lists like NTP servers can be added to, removed and reordered inline</li><li><em>Why:</em> people can see current values while changing them, which lowers the risk of mistakes</li></ul></div>
+    </section>
+    <section class="case-visuals" data-project-images="datera" data-project-name="Datera system settings redesign" data-image-start="6" data-image-count="3" aria-label="Redesigned system settings"></section>
+    <article class="case-content section">
+      <p><strong>Impact:</strong> in walkthroughs with sales engineers, common configuration tasks were about 25% faster. This is an estimate, not product analytics.</p>
+
+      <h3>Expanding the platform</h3>
+      <p>Each release added capabilities that needed a home. Because the dashboard and settings patterns were now consistent, new features could reuse list, detail, step and edit patterns instead of inventing new ones. Two examples:</p>
+      <p><strong>Remote snapshots: Datera to cloud.</strong> Datera added scheduled backups to cloud object storage. The risk was making local snapshots harder to understand. I showed local and remote schedules side by side, with the same edit form for both, and a cluster-wide schedule list that has filters and a compliance status. That way, operators can confirm every backup is running without opening each application.</p>
+    </article>
+    <section class="case-visuals" data-project-images="datera" data-project-name="Datera remote snapshots" data-image-start="12" data-image-count="5" data-columns="2" aria-label="Remote snapshot designs"></section>
+    <article class="case-content section">
+      <p><strong>Application templates.</strong> One application template can hold several storage templates, and each storage template can hold several volumes. I split creation into three guided steps (application, storage, volumes), with a live hierarchy tree beside the form so users always see what they’re building. Values the platform sets at deployment are labeled “resolved,” with a short explanation of when and how they’re set.</p>
+    </article>
+    <section class="template-diagram" aria-label="Application template hierarchy">
+      <div class="template-diagram-frame"><svg viewBox="0 0 885 350" role="img" aria-labelledby="td-title"><title id="td-title">Template hierarchy: the template page lists standalone storage templates and application templates. An application template can use several new or existing storage templates, and each storage template can hold several volumes.</title>
+<path d="M430 52V76H130V100M430 76H600V100" stroke="#b9b6ab" stroke-width="1.4" fill="none"/>
+<path d="M130 142V172" stroke="#b9b6ab" stroke-width="1.4" fill="none"/>
+<path d="M600 142V166H480V190M600 166H670V190M670 166H800V190" stroke="#b9b6ab" stroke-width="1.4" fill="none"/>
+<path d="M480 232V262M670 232V262" stroke="#b9b6ab" stroke-width="1.4" fill="none"/>
+<rect x="345.0" y="10" width="170" height="42" rx="8" fill="#171714"/><text x="430" y="36" text-anchor="middle" class="td-t td-root">Template page</text>
+<rect x="45.0" y="100" width="170" height="42" rx="8" fill="#fff" stroke="#cfccc2"/><text x="130" y="126" text-anchor="middle" class="td-t">Storage template</text>
+<rect x="505.0" y="100" width="190" height="42" rx="8" fill="#fff" stroke="#cfccc2"/><text x="600" y="126" text-anchor="middle" class="td-t">Application template</text>
+<rect x="400.0" y="190" width="160" height="42" rx="8" fill="#fff" stroke="#cfccc2"/><text x="480" y="216" text-anchor="middle" class="td-t">Storage template</text>
+<rect x="590.0" y="190" width="160" height="42" rx="8" fill="#fff" stroke="#cfccc2"/><text x="670" y="216" text-anchor="middle" class="td-t">Storage template</text>
+<rect x="760.0" y="190" width="80" height="42" rx="8" fill="none" stroke="#b9b6ab" stroke-dasharray="4 4"/><text x="800" y="216" text-anchor="middle" class="td-t td-muted">+ more</text>
+<rect x="96" y="172" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="91" y="177" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="86" y="182" width="88" height="32" rx="6" fill="#e3ece2" stroke="#bccdb9"/><text x="135" y="203" text-anchor="middle" class="td-t td-small">Volume</text><rect x="446" y="262" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="441" y="267" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="436" y="272" width="88" height="32" rx="6" fill="#e3ece2" stroke="#bccdb9"/><text x="485" y="293" text-anchor="middle" class="td-t td-small">Volume</text><rect x="636" y="262" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="631" y="267" width="88" height="32" rx="6" fill="#eef3ec" stroke="#bccdb9"/><rect x="626" y="272" width="88" height="32" rx="6" fill="#e3ece2" stroke="#bccdb9"/><text x="675" y="293" text-anchor="middle" class="td-t td-small">Volume</text>
+<text x="707" y="114" class="td-note">Uses several new or</text><text x="707" y="131" class="td-note">existing storage templates</text>
+<text x="130" y="236" text-anchor="middle" class="td-note">Reusable on its own</text>
+<text x="575" y="336" text-anchor="middle" class="td-note">Each storage template can hold several volumes</text>
+</svg></div>
+    </section>
+    <section class="case-visuals" data-project-images="datera" data-project-name="Datera application templates" data-image-start="3" data-image-count="3" data-columns="3" aria-label="Application template designs"></section>
+
+    <article class="case-content section">
+      <p><strong>Impact:</strong> remote snapshots, templates and every later feature reused the same list, detail, step and edit patterns, so each new capability felt familiar. Because I built the front end, they shipped as designed.</p>
+      <h2>What I’d do differently</h2>
+      <ul><li><strong>Get closer to customers.</strong> Sales engineers were a strong proxy, but I’d push for a few direct sessions with administrators to hear their problems first-hand.</li><li><strong>Measure more.</strong> I’d add product analytics early (time to resolve an alert, settings errors, which dashboard cards get clicked) instead of relying mostly on feedback.</li><li><strong>Test under pressure.</strong> I’d run dashboard tests as incident scenarios (“latency just spiked, find out why”), since that’s when the dashboard matters most.</li><li><strong>Design alerts as a workflow.</strong> Health counts showed that something was wrong. Next, I’d design the path from an alert to its cause and a fix.</li></ul>
+      <h2>Key learnings</h2>
+      <h3>Map the system before the screens</h3><p>Breaking an unfamiliar technical domain into objects, relationships and user decisions made it manageable, and gave every feature an obvious place.</p>
+      <h3>Dense data needs a strict hierarchy</h3><p>Operators don’t need less data; they need the right number first and the detail one step away.</p>
+      <h3>Designing in code closes the gap</h3><p>Owning design and front end meant I could test ideas against real data and implementation limits, and keep the shipped product true to the design.</p>
+      <a class="next-case" href="innovation-incubator-mobile.html"><span class="next-case-copy"><span class="section-kicker">NEXT CASE STUDY · 4 OF 5</span><strong>Caregiving app</strong><span class="next-case-company">Innovation Incubator</span><span class="next-case-cta">View case study <span aria-hidden="true">→</span></span></span><span class="next-case-image"><img src="assets/covers/caregiving.png" alt="" loading="lazy" /></span></a>
+      <section class="related-work" aria-label="You may also like"><p class="section-kicker">YOU MAY ALSO LIKE</p><div><a href="cisco.html">Cisco <span>2025–Present</span></a><a href="innovation-incubator.html">Inventory management <span>2021–2025</span></a><a href="innovation-incubator-mobile.html">Caregiving app <span>2022</span></a><a href="grocery-delivery.html">Grocery delivery app <span>2021</span></a></div></section>
+      <a class="case-footer-link" href="work.html">← Back to all work</a>
+    </article>
+  </main>
+  <footer class="site-footer"><span>© 2026 Nikhita Kumar</span><span class="footer-links"><a href="mailto:nikhita.kmr@gmail.com">Email</a><a href="https://www.linkedin.com/in/nikhitakumar/" target="_blank" rel="noreferrer">LinkedIn ↗</a></span><a href="#top">Back to top ↑</a></footer>
+  <script src="project-gallery.js"></script>
+  <script src="case-toc.js"></script>
+  <script src="back-to-top.js"></script>
+  <script src="motion.js"></script>
+  <script src="reading-progress.js"></script>
+  <script src="video-clips.js"></script>
+  <script src="page-transitions.js"></script>
+</body>
+</html>
